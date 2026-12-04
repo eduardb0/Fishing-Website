@@ -1,0 +1,89 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>Contact | BC Fishing Guide</title>
+    <link rel="stylesheet" href="css/styles.css">
+</head>
+<body>
+    <!-- top bar and nav links -->
+    <header>
+        <p class="site-name">BC Fishing Guide</p>
+        <nav>
+            <ul>
+                <li><a href="index.html">Home</a></li>
+                <li><a href="species.html">Fish Species</a></li>
+                <li><a href="fishing-spots.html">Fishing Spots</a></li>
+                <li><a href="licences-and-rules.html">Licences and Rules</a></li>
+                <li><a href="contact.html" aria-current="page">Contact</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <main>
+        <h1>Contact Us</h1>
+        <p>Have a question about fishing in BC, or a spot we should add to the site? Use the form below to send us a note.</p>
+
+        <!-- main contact form -->
+        <section>
+            <h2>Send Us a Message</h2>
+            <form>
+                <div class="field">
+                    <label for="name">Full name</label>
+                    <input type="text" id="name" name="name" autocomplete="name" required>
+                </div>
+
+                <div class="field">
+                    <label for="email">Email address</label>
+                    <input type="email" id="email" name="email" autocomplete="email" required>
+                </div>
+
+                <div class="field">
+                    <label for="trip-date">Planned trip date</label>
+                    <input type="date" id="trip-date" name="trip-date">
+                </div>
+
+                <fieldset>
+                    <legend>Your fishing experience</legend>
+                    <div>
+                        <input type="radio" id="beginner" name="experience" value="beginner">
+                        <label for="beginner">Beginner</label>
+                    </div>
+                    <div>
+                        <input type="radio" id="intermediate" name="experience" value="intermediate">
+                        <label for="intermediate">Intermediate</label>
+                    </div>
+                    <div>
+                        <input type="radio" id="experienced" name="experience" value="experienced">
+                        <label for="experienced">Experienced</label>
+                    </div>
+                </fieldset>
+
+                <div class="field">
+                    <label for="message">Your message</label>
+                    <textarea id="message" name="message" rows="6"></textarea>
+                </div>
+
+                <div>
+                    <input type="checkbox" id="newsletter" name="newsletter" value="yes">
+                    <label for="newsletter">Send me a monthly BC fishing report by email</label>
+                </div>
+
+                <button type="submit">Send Message</button>
+            </form>
+        </section>
+
+        <!-- note about reply times -->
+        <section>
+            <h2>Before You Write</h2>
+            <p>Many common questions about licences and seasons are already answered on our Licences and Rules page, so you may want to check there first.</p>
+            <p>We are a small student team, so please allow a few days for a reply. We read every message and use your ideas to improve the guide.</p>
+        </section>
+    </main>
+
+    <footer>
+        <p>&copy; 2026 BC Fishing Guide. Website created by Eduard and Harry.</p>
+    </footer>
+</body>
+</html>
