@@ -135,7 +135,7 @@ footer {
     border-top: 5px solid #1d6b5f;
 }
 
-/* Fishing spot cards /
+/* Fishing spot cards */
 .spot-list {
     display: flex;
     flex-wrap: wrap;
@@ -154,7 +154,7 @@ footer {
     margin-top: 12px;
 }
 
-/ Contact form */
+/* Contact form */
 form {
     padding: 20px;
     background-color: #ffffff;
