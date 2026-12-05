@@ -134,3 +134,76 @@ footer {
     background-color: #0b3c5d;
     border-top: 5px solid #1d6b5f;
 }
+
+/* Fishing spot cards /
+.spot-list {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 20px;
+}
+
+.spot-card {
+    flex: 1 1 250px;
+    padding: 18px;
+    background-color: #ffffff;
+    border: 2px solid #c9d6df;
+    border-radius: 8px;
+}
+
+.spot-card h3 {
+    margin-top: 12px;
+}
+
+/ Contact form */
+form {
+    padding: 20px;
+    background-color: #ffffff;
+    border: 2px solid #c9d6df;
+    border-radius: 8px;
+}
+
+.field {
+    margin-bottom: 18px;
+}
+
+.field label {
+    display: block;
+    margin-bottom: 5px;
+    font-weight: bold;
+}
+
+.field input, .field textarea {
+    width: 100%;
+    padding: 10px;
+    font-family: Arial, Helvetica, sans-serif;
+    font-size: 16px;
+    border: 2px solid #5a6b78;
+    border-radius: 5px;
+}
+
+fieldset {
+    margin: 0 0 18px;
+    padding: 10px 20px;
+    border: 2px solid #c9d6df;
+    border-radius: 5px;
+}
+
+legend {
+    padding: 0 5px;
+    font-weight: bold;
+}
+
+button {
+    margin-top: 20px;
+    padding: 10px 20px;
+    font-size: 17px;
+    color: #ffffff;
+    background-color: #1d6b5f;
+    border: none;
+    border-radius: 5px;
+    cursor: pointer;
+}
+
+button:hover {
+    background-color: #155249;
+}
